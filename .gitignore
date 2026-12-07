@@ -1,0 +1,15 @@
+# Python virtual environment & caches
+.venv-frida16/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Oversized binaries (>100 MB GitHub limit)
+game-test-flash.apk
+*.apk
+reference/native/libUE4.so
+tools/frida-server-*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

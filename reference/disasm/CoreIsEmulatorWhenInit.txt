@@ -1,0 +1,110 @@
+﻿            0x07f8c124      ff4307d1       sub sp, sp, 0x1d0
+            0x07f8c128      fd7b1aa9       stp x29, x30, [sp, 0x1a0]
+            0x07f8c12c      fc571ba9       stp x28, x21, [sp, 0x1b0]
+            0x07f8c130      f44f1ca9       stp x20, x19, [sp, 0x1c0]
+            0x07f8c134      fd830691       add x29, sp, 0x1a0
+            0x07f8c138      55d03bd5       mrs x21, tpidr_el0
+            0x07f8c13c      a81640f9       ldr x8, [x21, 0x28]
+            0x07f8c140      a8831ff8       stur x8, [x29, -8]
+            0x07f8c144      08a90390       adrp x8, 0xf4ac000
+            0x07f8c148      08e945f9       ldr x8, [x8, 0xbd0]
+            0x07f8c14c      080140b9       ldr w8, [x8]
+            0x07f8c150      1f050031       cmn w8, 1
+        ,=< 0x07f8c154      60000054       b.eq 0x7f8c160
+        |   0x07f8c158      33008052       mov w19, 1
+       ,==< 0x07f8c15c      41000014       b 0x7f8c260
+       |`-> 0x07f8c160      a0b301d1       sub x0, x29, 0x6c
+       |    0x07f8c164      810c8052       mov w1, 0x64                ; 'd'
+       |    0x07f8c168      8619ff97       bl 0x7f52780
+       |,=< 0x07f8c16c      e0030036       tbz w0, 0, 0x7f8c1e8
+       ||   0x07f8c170      a0b301d1       sub x0, x29, 0x6c
+       ||   0x07f8c174      ff8700f9       str xzr, [sp, 0x108]
+       ||   0x07f8c178      eec66995       bl 0xd9fdd30
+       ||   0x07f8c17c      e20300aa       mov x2, x0
+       ||   0x07f8c180      e0230091       add x0, sp, 8
+       ||   0x07f8c184      a1b301d1       sub x1, x29, 0x6c
+       ||   0x07f8c188      23008052       mov w3, 1
+       ||   0x07f8c18c      bd567b97       bl 0x5e61c80
+       ||   0x07f8c190      f38b40f9       ldr x19, [sp, 0x110]
+       ||   0x07f8c194      bf7f38a9       stp xzr, xzr, [x29, -0x80]
+      ,===< 0x07f8c198      530400b4       cbz x19, 0x7f8c220
+      |||   0x07f8c19c      68024079       ldrh w8, [x19]
+     ,====< 0x07f8c1a0      08040034       cbz w8, 0x7f8c220
+     ||||   0x07f8c1a4      680a0091       add x8, x19, 2
+     ||||   0x07f8c1a8      34008052       mov w20, 1
+    .-----> 0x07f8c1ac      09254078       ldrh w9, [x8], 2
+    :||||   0x07f8c1b0      94060011       add w20, w20, 1
+    `=====< 0x07f8c1b4      c9ffff35       cbnz w9, 0x7f8c1ac
+     ||||   0x07f8c1b8      880e0051       sub w8, w20, 3
+     ||||   0x07f8c1bc      1f090031       cmn w8, 2
+    ,=====< 0x07f8c1c0      8b010054       b.lt 0x7f8c1f0
+    |||||   0x07f8c1c4      a00302d1       sub x0, x29, 0x80
+    |||||   0x07f8c1c8      e103142a       mov w1, w20
+    |||||   0x07f8c1cc      a23f7b97       bl 0x5e5c054
+    |||||   0x07f8c1d0      a1237129       ldp w1, w8, [x29, -0x78]
+    |||||   0x07f8c1d4      2900140b       add w9, w1, w20
+    |||||   0x07f8c1d8      3f01086b       cmp w9, w8
+    |||||   0x07f8c1dc      a98318b8       stur w9, [x29, -0x78]
+   ,======< 0x07f8c1e0      4c010054       b.gt 0x7f8c208
+  ,=======< 0x07f8c1e4      0b000014       b 0x7f8c210
+  ||||||`-> 0x07f8c1e8      f3031f2a       mov w19, wzr
+  ||||||,=< 0x07f8c1ec      1d000014       b 0x7f8c260
+  ||`-----> 0x07f8c1f0      e8031f2a       mov w8, wzr
+  || ||||   0x07f8c1f4      e1031f2a       mov w1, wzr
+  || ||||   0x07f8c1f8      2900140b       add w9, w1, w20
+  || ||||   0x07f8c1fc      3f01086b       cmp w9, w8
+  || ||||   0x07f8c200      a98318b8       stur w9, [x29, -0x78]
+  ||,=====< 0x07f8c204      6d000054       b.le 0x7f8c210
+  |`------> 0x07f8c208      a00302d1       sub x0, x29, 0x80
+  | |||||   0x07f8c20c      6e3f7b97       bl 0x5e5bfc4
+  `-`-----> 0x07f8c210      a00358f8       ldur x0, [x29, -0x80]
+     ||||   0x07f8c214      827e7f93       sbfiz x2, x20, 1, 0x20
+     ||||   0x07f8c218      e10313aa       mov x1, x19
+     ||||   0x07f8c21c      5b2f3c94       bl 0x8e97f88
+     ``---> 0x07f8c220      e08740f9       ldr x0, [sp, 0x108]
+       ||   0x07f8c224      400000b4       cbz x0, 0x7f8c22c
+       ||   0x07f8c228      8bec3c94       bl 0x8ec7454
+       ||   0x07f8c22c      41ebfdf0       adrp x1, 0x3cf7000
+       ||   0x07f8c230      21b83491       add x1, x1, 0xd2e
+       ||   0x07f8c234      a00302d1       sub x0, x29, 0x80
+       ||   0x07f8c238      22008052       mov w2, 1
+       ||   0x07f8c23c      04008012       mov w4, -1
+       ||   0x07f8c240      e3031f2a       mov w3, wzr
+       ||   0x07f8c244      09e43b94       bl 0x8e85268
+       ||   0x07f8c248      e803002a       mov w8, w0
+       ||   0x07f8c24c      a00358f8       ldur x0, [x29, -0x80]
+       ||   0x07f8c250      1f050031       cmn w8, 1
+       ||   0x07f8c254      f3179f1a       cset w19, eq
+       ||   0x07f8c258      400000b4       cbz x0, 0x7f8c260
+       ||   0x07f8c25c      7eec3c94       bl 0x8ec7454
+       ``-> 0x07f8c260      a81640f9       ldr x8, [x21, 0x28]
+            0x07f8c264      a9835ff8       ldur x9, [x29, -8]
+            0x07f8c268      1f0109eb       cmp x8, x9
+            0x07f8c26c      e1000054       b.ne 0x7f8c288
+            0x07f8c270      e003132a       mov w0, w19
+            0x07f8c274      f44f5ca9       ldp x20, x19, [sp, 0x1c0]
+            0x07f8c278      fc575ba9       ldp x28, x21, [sp, 0x1b0]
+            0x07f8c27c      fd7b5aa9       ldp x29, x30, [sp, 0x1a0]
+            0x07f8c280      ff430791       add sp, sp, 0x1d0
+            0x07f8c284      c0035fd6       ret
+            0x07f8c288      a6c66995       bl 0xd9fdd20
+            0x07f8c28c      793b7b97       bl 0x5e5b070
+            0x07f8c290      783b7b97       bl 0x5e5b070
+            0x07f8c294      a80358f8       ldur x8, [x29, -0x80]
+            0x07f8c298      f30300aa       mov x19, x0
+            0x07f8c29c      680000b4       cbz x8, 0x7f8c2a8
+            0x07f8c2a0      e00308aa       mov x0, x8
+            0x07f8c2a4      6cec3c94       bl 0x8ec7454
+            0x07f8c2a8      e08740f9       ldr x0, [sp, 0x108]
+            0x07f8c2ac      200200b4       cbz x0, 0x7f8c2f0
+            0x07f8c2b0      69ec3c94       bl 0x8ec7454
+            0x07f8c2b4      0f000014       b 0x7f8c2f0
+            0x07f8c2b8      6e3b7b97       bl 0x5e5b070
+            0x07f8c2bc      6d3b7b97       bl 0x5e5b070
+            0x07f8c2c0      a80358f8       ldur x8, [x29, -0x80]
+            0x07f8c2c4      f30300aa       mov x19, x0
+            0x07f8c2c8      480100b4       cbz x8, 0x7f8c2f0
+            0x07f8c2cc      e00308aa       mov x0, x8
+            0x07f8c2d0      61ec3c94       bl 0x8ec7454
+            0x07f8c2d4      07000014       b 0x7f8c2f0
+            0x07f8c2d8      663b7b97       bl 0x5e5b070

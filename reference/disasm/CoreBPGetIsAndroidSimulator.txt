@@ -1,0 +1,6 @@
+﻿            0x06acdb48      e84e04f0       adrp x8, 0xf4ac000
+            0x06acdb4c      08e945f9       ldr x8, [x8, 0xbd0]
+            0x06acdb50      080140b9       ldr w8, [x8]
+            0x06acdb54      1f050031       cmn w8, 1
+            0x06acdb58      e0079f1a       cset w0, ne
+            0x06acdb5c      c0035fd6       ret

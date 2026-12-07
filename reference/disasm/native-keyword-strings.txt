@@ -1,0 +1,60 @@
+libanogs.so	0x97c75	|emulator_name=
+libapp.so	0x5d8f7	AddLowMemUserReply
+libapp.so	0x66896	MicrophoneVolumeMute
+libapp.so	0x7624c	AddLowMemUserRequest
+libapp.so	0x7a550	IsInLowMemUserListReply
+libapp.so	0x7aa32	sns.action.simulator_crash
+libapp.so	0x8586b	AudioVolumeMute
+libapp.so	0x91c80	Memuat ulang
+libapp.so	0xd4e8d	RemLowMemUserReply
+libapp.so	0xd659a	IsInLowMemUserListRequest
+libapp.so	0xdae83	RemLowMemUserRequest
+libcubehawk.so	0x15ca9	Java_com_tencent_hawk_bridge_HawkNative_checkEmulator
+libcubehawk.so	0x1699f	Java_com_tencent_hawk_bridge_HawkNative_setTencentQemuBlocked
+libcubehawk.so	0x16a7c	_Z10isEmulatorPKcS0_
+libcubehawk.so	0x16ecf	_ZN4Hawk13checkEmulatorEPKcS1_
+libcubehawk.so	0x17175	_ZN4Hawk21setTencentQemuBlockedEv
+libcubehawk.so	0x175e0	_Z22getTencentEmulatorInfoPci
+libcubehawk.so	0x11a94f	check qemu in setting gfx info :%d
+libcubehawk.so	0x11aa6f	check qemu in setting native device info
+libcubehawk.so	0x11afaf	ci_ptr->qemu_id
+libcubehawk.so	0x11afbf	ci_ptr->qemu_iden
+libcubehawk.so	0x11b52c	bluestacks
+libcubehawk.so	0x11b566	/system/bin/qemu_props
+libcubehawk.so	0x11b57d	/system/bin/androVM-prop
+libcubehawk.so	0x11b596	/system/bin/microvirt-prop
+libcubehawk.so	0x11b5b1	/system/lib/libdroid4x.so
+libcubehawk.so	0x11b5cb	/system/bin/windroyed
+libcubehawk.so	0x11b5e1	/system/bin/microvirtd
+libcubehawk.so	0x11b5f8	/system/bin/nox-prop
+libcubehawk.so	0x11b60d	/system/bin/ttVM-prop
+libcubehawk.so	0x11b623	/system/bin/droid4x-prop
+libcubehawk.so	0x11b63c	init.svc.vbox86-setup
+libcubehawk.so	0x11b652	/system/lib/libc_malloc_debug_qemu.so
+libcubehawk.so	0x11b6bb	Emulator msg : %s
+libcubehawk.so	0x11b738	Tencent Qemu blocked
+libflutter.so	0x1f7a04	Enable rendering using the Skia software backend. This is useful when testing Flutter on emulators. By default, Flutter will attempt to either use OpenGL, Metal, or Vulkan.
+libflutter.so	0x20bde3	Android Emulator OpenGL ES Translator
+libflutter.so	0x26a344	Android Emulator OpenGL ES Translator
+libmeemo_mmkv.so	0x1ca45	ashmemUnLock
+libPixVideo.so	0x3387	pandora_video_set_emulator
+libUE4.so	0x4189b28	SetVolumeMultiplier
+libUE4.so	0x419a3eb	ShootTimeMuzzleDistThres
+libUE4.so	0x419ae30	IsEmulatorWhenInit
+libUE4.so	0x4224dd6	BPGetIsAndroidSimulator
+libUE4.so	0x422783a	GetEmulatorName
+libUE4.so	0x4298c15	TimeMultiplier
+libUE4.so	0x42d62aa	DebugWorldPlayerAvatarInfo
+libUE4.so	0x430371c	OldPlayerState
+libUE4.so	0x4331078	NewVolumeMultiplier
+libUE4.so	0x4342836	SpeekerVolumeMUFactor
+libUE4.so	0x4347927	VolumeMultiplier
+libUE4.so	0x4371144	IsEmulator
+libUE4.so	0x4371903	MicVolumeMUFactor
+libUE4.so	0x43b0a89	MaxDynamicLoadingWorldPlayer
+libUE4.so	0x43b773d	ShootTimeMuzzleZThres
+libUE4.so	0x44180e6	NeedHoldPlayerState
+libUE4.so	0x44550c8	ReplicatedTimeMultiplier
+libUE4.so	0xa1ea465	3LttvM
+libUE4.so	0xa1ea5bd	CLttvM
+libUE4.so	0xb2f3473	TTvm
